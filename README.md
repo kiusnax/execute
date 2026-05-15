@@ -2,6 +2,10 @@
 
 一款基于 Python Tkinter 开发的轻量级 Windows 后台服务管理工具。它可以帮助您同时管理并运行多个命令行任务（如 Web 服务器、代理工具、内网穿透脚本等），提供实时的进程监控、日志查看以及便捷的系统集成功能。
 
+
+![image](https://github.com/kiusnax/execute/blob/main/resource/1.png?raw=true)
+![image2](https://github.com/kiusnax/execute/blob/main/resource/2.png?raw=true)
+
 ## 核心功能
 
 *   **🚀 多任务并发管理**：采用标签页（Tabs）设计，可同时监控和控制多个不同的命令行程序。
