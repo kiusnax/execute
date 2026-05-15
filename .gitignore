@@ -1,0 +1,8 @@
+app.lock
+__pycache__
+多任务管理器.exe
+tmp
+dist
+build
+CMD多任务管理器.exe
+config.json
