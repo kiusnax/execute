@@ -1,8 +1,6 @@
-app.lock
-__pycache__
-多任务管理器.exe
-tmp
-dist
-build
-CMD多任务管理器.exe
+.vs/
+/dist/
+/build/
+/tmp/
 config.json
+config.json.*.tmp

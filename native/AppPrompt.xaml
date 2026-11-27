@@ -1,0 +1,27 @@
+<Window xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Width="450" SizeToContent="Height" WindowStyle="None" ResizeMode="NoResize"
+        AllowsTransparency="True" Background="Transparent" ShowInTaskbar="False"
+        WindowStartupLocation="CenterOwner" UseLayoutRounding="True" SnapsToDevicePixels="True" xml:lang="zh-CN"
+        TextOptions.TextFormattingMode="Display" TextOptions.TextRenderingMode="Grayscale"
+        FontFamily="Segoe UI Variable Text, Microsoft YaHei UI, Segoe UI" FontSize="13"
+        Foreground="{DynamicResource Text}">
+  <Border Background="{DynamicResource Surface}" BorderBrush="{DynamicResource Divider}" BorderThickness="1"
+          CornerRadius="9">
+    <StackPanel>
+      <StackPanel Margin="21,19,21,20">
+        <TextBlock x:Name="PromptTitle" FontSize="20" FontWeight="Medium" TextWrapping="Wrap" Margin="0,0,0,8"/>
+        <ScrollViewer VerticalScrollBarVisibility="Auto" MaxHeight="250" FocusVisualStyle="{x:Null}">
+          <TextBlock x:Name="PromptBody" TextWrapping="Wrap" Foreground="{DynamicResource Muted}"/>
+        </ScrollViewer>
+      </StackPanel>
+      <Border Background="{DynamicResource Canvas}" BorderBrush="{DynamicResource Divider}" BorderThickness="0,1,0,0"
+              CornerRadius="0,0,8,8" Padding="21,12">
+        <StackPanel Orientation="Horizontal" HorizontalAlignment="Right">
+          <Button x:Name="PromptAccept" MinWidth="86" Margin="0,0,8,0" Style="{DynamicResource PrimaryButton}"/>
+          <Button x:Name="PromptCancel" Content="取消" MinWidth="86" IsCancel="True"/>
+        </StackPanel>
+      </Border>
+    </StackPanel>
+  </Border>
+</Window>
